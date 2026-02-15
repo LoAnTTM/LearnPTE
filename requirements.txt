@@ -1,0 +1,6 @@
+TTS==0.22.0
+vosk==0.3.44
+sounddevice==0.4.7
+soundfile==0.12.1
+prompt_toolkit==3.0.47
+setuptools==65.7.0
