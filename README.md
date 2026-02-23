@@ -7,7 +7,7 @@ A lightweight terminal-based trainer for core PTE practice tasks. This repositor
 ## Overview
 This project is split into two standalone apps:
 - `apps/app.py`: WFD + RS (loads and preloads TTS/STT models)
-- `apps/essay.py`: Essay template typing practice (no TTS/STT loading)
+- `apps/writing.py`: Writing practice (Essay + Topic Sentences, no TTS/STT loading)
 
 ## Features
 
@@ -26,7 +26,7 @@ This project is split into two standalone apps:
 - Includes replay / next / quit flow.
 - Supports `Sequential` and `Random` order.
 
-### 3) Essay Template Practice - `apps/essay.py`
+### 3) Writing Practice - `apps/writing.py`
 - Reads template from `docs/essay_template.txt`.
 - Inline typing overlay for memorization practice.
 - Idle-based hint reveal behavior.
@@ -40,11 +40,12 @@ This project is split into two standalone apps:
 LearnPTE/
 ├─ apps/
 │  ├─ app.py
-│  └─ essay.py
+│  └─ writing.py
 ├─ docs/
 │  ├─ wfd_sentences.txt
 │  ├─ rs_sentences.txt
-│  └─ essay_template.txt
+│  ├─ essay_template.txt
+│  └─ essay_sentences.txt
 ├─ Models/
 ├─ requirements.txt
 └─ README.md
@@ -76,13 +77,13 @@ brew install espeak-ng
 python apps/app.py
 ```
 
-### Essay Template
+### Writing (Essay + Topic Sentences)
 ```bash
-python apps/essay.py
+python apps/writing.py
 ```
 
 ## Notes
 - Sentence datasets are stored in `docs/`.
 - If you move or rename dataset files, update paths in:
   - `apps/app.py`
-  - `apps/essay.py`
+  - `apps/writing.py`
